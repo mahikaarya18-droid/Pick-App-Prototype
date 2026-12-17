@@ -2,7 +2,7 @@
 
 A clickable prototype of the picker handheld for the Apex Retail Pick Module case study. It runs in any browser as a single page (`index.html`).
 
-**Live prototype:** https://mahikaarya18-droid.github.io/pick-app-prototype/
+**Live prototype:** https://mahikaarya18-droid.github.io/Pick-App-Prototype/
 
 ## How to use it
 
